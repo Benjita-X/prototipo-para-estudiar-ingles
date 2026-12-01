@@ -162,3 +162,25 @@ Cuatro tipos. Estos son los mismos que se pueden importar desde ChatGPT.
 Copia esto en ChatGPT y adjunta `index.html`:
 
 > Este es un prototipo de app web de un solo archivo para estudiar inglés A1 (Wide Angle 1B, unidades 7 y 8: pasado simple, was/were, conectores and/but/because) para una prueba de INACAP el 4 de diciembre de 2026. Lee el README para ver el contexto. Quiero que mejores la app sin romper lo que ya funciona, manteniéndola en un solo archivo HTML sin librerías externas. Devuélveme siempre el archivo completo. Primero te pido: [escribe aquí qué quieres cambiar].
+
+
+## Módulo ES4 (1 de diciembre de 2026)
+
+Entrada destacada ES4: teoría del 1B incorporada en diez capítulos con narración
+bilingüe, alternativas, 16 ejercicios de desarrollo, tres relatos originales de
+listening, dictado, lectura y redacción libre. Incluye simulacro de 29 actividades
+(28 respuestas cerradas y una redacción), guardado de borradores, reanudación,
+explicaciones y repaso de errores. No es una prueba oficial ni promete una nota.
+La redacción libre usa pauta de autoevaluación; no tiene corrección automática.
+El audio usa las voces del dispositivo, no grabaciones de Oxford. Para escuchar
+sin conexión deben estar instaladas voces locales de inglés y español.
+
+`es4-module.js` contiene el módulo y se incrusta entre ES4_MODULE_START y
+ES4_MODULE_END en `index.html`, para conservar el uso de un único archivo local.
+Al editarlo, actualizar también ese bloque y la versión de `sw.js`.
+
+Verificación de navegador: `check-es4.cjs` requiere Playwright y Chrome.
+Ejecutar con `node check-es4.cjs` después de instalar Playwright en el entorno.
+Comprueba capítulos, selección de idiomas (con voz simulada), guardado tras
+recarga, simulacro completo, respuestas incorrectas, reintentos y ancho móvil.
+No verifica el sonido físico de los parlantes.
